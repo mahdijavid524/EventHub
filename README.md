@@ -1,3 +1,5 @@
 # EventHub
-Event ticketing REST API built with Django &amp; DRF: events, ticket booking, payments, Docker, CI/CD
-An event ticketing REST API built with Django.
+
+Event ticketing REST API built with Django & DRF.
+
+Features: events, ticket booking, payments, Docker, CI/CD.
