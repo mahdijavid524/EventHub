@@ -1,7 +1,7 @@
 [project]
 name = "eventhub"
 version = "0.1.0"
-description = "Add your description here"
+description = "Event ticketing REST API built with Django & DRF"
 readme = "README.md"
 authors = [
     { name = "Mahdi Javid", email = "mahdijavid524@gmail.com" }
