@@ -8,6 +8,7 @@ class Event(models.Model):
     slug = models.SlugField(max_length=100, unique=True, allow_unicode=True)
     description = models.TextField(blank=True)
     city = models.CharField(max_length=100)
+    venue = models.CharField(max_length=200)
     starts_at = models.DateTimeField()
     ends_at = models.DateTimeField(null=True, blank=True)
     is_published = models.BooleanField(default=False)
