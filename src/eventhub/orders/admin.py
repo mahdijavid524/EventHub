@@ -13,5 +13,6 @@ class OrderAdmin(admin.ModelAdmin):
         "status",
         "created_at",
     ]
+    list_select_related = ["user", "ticket_type__event"]
     list_filter = ["status", "created_at"]
     search_fields = ["user__username", "ticket_type__event__title"]
